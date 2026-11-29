@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="75%" alt="Pixel art banner: a knight guards a moonlit castle wall, deflects a dragon's fire, and slays it" />
+  <img src="./banner.svg" width="90%" alt="Pixel art banner: a knight guards a moonlit castle wall, deflects a dragon's fire, and slays it" />
 </p>
 
 <p align="center">
