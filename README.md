@@ -43,16 +43,21 @@ Every project has its own repo with the configs, the rules, and the problems I h
   <img src="https://img.shields.io/badge/Suricata-0A2540?style=for-the-badge&logoColor=white" alt="Suricata" />
   <img src="https://img.shields.io/badge/pfSense-0A2540?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense" />
   <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-0A2540?style=for-the-badge&logoColor=white" alt="MITRE ATT&CK" />
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Proxmox-1E3A5F?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
   <img src="https://img.shields.io/badge/Docker-1E3A5F?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-1E3A5F?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
   <img src="https://img.shields.io/badge/Bash-1E3A5F?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logoColor=white" alt="Microsoft Azure" />
   <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge&logoColor=white" alt="Entra ID" />
-  <img src="https://img.shields.io/badge/C%23-1E90FF?style=for-the-badge&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-1E90FF?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Rust-1E90FF?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/JavaScript-1E90FF?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%23-0078D4?style=for-the-badge&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-0078D4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/JavaScript-0078D4?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
