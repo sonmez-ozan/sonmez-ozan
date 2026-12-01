@@ -28,7 +28,7 @@ Every project has its own repo with the configs, the rules, and the problems I h
 | 1 | [soc-lab-infrastructure](https://github.com/sonmez-ozan/soc-lab-infrastructure) | pfSense, VLAN segmentation, firewall policy, core VMs | Cleared |
 | 2 | [soc-lab-wazuh](https://github.com/sonmez-ozan/soc-lab-wazuh) | Wazuh SIEM, custom file integrity monitoring, MITRE-mapped brute-force detection, automated active response | Cleared |
 | 3 | [soc-lab-suricata](https://github.com/sonmez-ozan/soc-lab-suricata) | Suricata NIDS, custom SSH brute-force rule (T1110), alerts forwarded to Wazuh | Cleared |
-| 4 | Azure Hybrid SOC | Azure VM monitored by the home Wazuh server over WireGuard, Defender for Cloud, flow logs, Entra ID sign-in logs | Next |
+| 4 | [Azure Hybrid SOC](https://github.com/sonmez-ozan/azure-hybrid-soc) | Azure VM monitored by the home Wazuh server over WireGuard, Defender for Cloud, flow logs, Entra ID sign-in logs | Next |
 | 5 | Identity & Access | Entra ID SSO, MFA, Conditional Access, RBAC, sign-in alerting | Planned |
 | 6 | DevSecOps Pipeline | GitHub Actions with SAST, dependency, container, and IaC scanning | Planned |
 | 7 | Vulnerability Management | Greenbone / OpenVAS scanning and remediation tracking | Planned |
